@@ -55,4 +55,4 @@ When Battman fails to open a connection to the Apple System Management Controlle
 
 ---
 
-For further assistance, please open an issue on our [[issues](https://github.com/Torrekie/Battman/issues)](https://github.com/Torrekie/Battman/issues).
+For further assistance, please open an [issue](https://github.com/Torrekie/Battman/issues/new).
