@@ -17,7 +17,7 @@ When Battman fails to open a connection to the Apple System Management Controlle
 
 1. Verify your macOS/iOS version is supported by Battman.
 2. Reinstall and try again.
-3. Ensure Battman is installed correctly (see [Installation Guide](https://github.com/Torrekie/Battman#installation)).
+3. Ensure Battman is installed correctly (see [Installation Guide](https://github.com/Torrekie/Battman/wiki/Installation)).
 
 ---
 
@@ -51,7 +51,7 @@ When Battman fails to open a connection to the Apple System Management Controlle
 
 **Troubleshooting Steps:**
 
-1. Ensure Battman is installed correctly (see [Installation Guide](https://github.com/Torrekie/Battman#installation)).
+1. Ensure Battman is installed correctly (see [Installation Guide](https://github.com/Torrekie/Battman/wiki/Installation)).
 
 ---
 
