@@ -1,1 +1,0 @@
-This describes how you able to modify system thermal behavior by Battman's "Thermal Tunes" page.
